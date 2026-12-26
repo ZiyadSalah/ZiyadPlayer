@@ -8,7 +8,11 @@
 
 ## التحميل
 
-نزّل ملف `ZiyadPlayer-2.0.apk` من صفحة **Releases**، ثم افتحه على الهاتف واسمح بالتثبيت من مصدر غير معروف.
+نزّل ملف `ZiyadPlayer-2.0.apk` من صفحة **Releases**، أو من الرابط المباشر:
+
+https://github.com/ZiyadSalah/ZiyadPlayer/releases/download/v2.0/ZiyadPlayer-2.0.apk
+
+ثم افتحه على الهاتف واسمح بالتثبيت من مصدر غير معروف.
 
 ## المميزات
 
